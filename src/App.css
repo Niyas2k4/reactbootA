@@ -1,0 +1,216 @@
+*{
+    margin: 0 !important;
+    padding: 0 ;
+}
+.mynav{
+  /* padding-top: 2rem; */
+    position: relative;
+    color: white !important;
+}
+#root{
+    margin: 0;
+    padding: 0;
+    width: 100% !important;
+}
+#basic-navbar-nav{
+color: white;
+}
+ .b1{
+  
+    height: 100vh;
+    width: 100% !important;
+    margin: 0;
+    padding: 0;
+    padding-top: 20vh;
+    position: absolute;
+    top: 0;
+    z-index: 1;
+    background-image: url("\src\assets\bga.png");
+    background-size: cover;
+ }
+
+
+.navbar-font .nav-link {
+  color: white !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+
+.navbar-font .nav-link:hover {
+  color: #f0f0f0 !important;
+}
+
+
+.custom-btn a {
+  color: white;
+  text-decoration: none;
+  margin: 0 3px;
+}
+
+.custom-btn {
+  background-color: rgba(243, 3, 3, 0.813);
+  border: 1px solid white;
+  border-radius: 6px;
+  padding: 4px 10px;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+
+.custom-btn:hover {
+  background-color: white;
+}
+
+.custom-btn:hover a {
+  color: black;
+}
+@media (min-width: 991px){
+  .b1{
+    padding-left: 12rem;
+    height: 80vh !important;
+  }
+
+}
+@media (max-width: 991px) {
+    
+  .navbar-collapse {
+    background-color: white !important; 
+    border-radius: 10px;
+    padding: 10px;
+  }
+
+  .navbar-font .nav-link {
+    color: black !important;
+  }
+
+  .custom-btn {
+    border-color: black;
+  }
+
+  .custom-btn a {
+    color: black;
+  }
+  .b2{
+    margin-top: 120vh !important;
+    padding-top: 10rem;
+  }
+}
+
+.contentsection{
+    h1{
+    color: rgb(255, 255, 255);
+    font-size: 3.5rem;
+}
+}
+.b2{
+  margin-top: 85vh !important;
+  z-index: 4 !important;
+
+}
+.b2seta{
+  text-align: center;
+  margin: auto;
+}
+.b3{
+  background-image: url("\src\assets\bga.png");
+  background-size: cover;
+  height: 48vh;
+  padding-top: 4rem;
+}
+.mypro h3{
+  /* padding: 15px; */
+  /* margin-bottom: 1.1rem; */
+  margin-top: 2rem !important;
+
+}
+.setc{
+  margin: auto !important;
+  width: 80%;
+}
+.setd{
+  width: 80%;
+  text-align: center !important;
+  margin: auto !important;
+
+}
+.sete{
+ background-image: url("\src\assets\bga.png");
+  background-size: cover;
+  height: 44vh;
+  min-height: fit-content;
+  
+  color: white;
+  text-align: left;
+  line-height: 1cm;
+  padding: 2rem;
+  padding-top: 4rem;
+  p{
+    margin-top: 1mm !important;
+  }
+
+}
+.ficon{
+ 
+    background-color: rgba(52, 7, 129, 0.797);
+    padding: 10px;
+    color: rgb(255, 246, 246);
+    border-radius: 1cm;
+    font-size: 1cm;
+
+
+}
+.ficon:hover{
+    background: linear-gradient(rgb(234, 96, 4));
+}
+.setf{
+  padding: 4vh 2vh;
+  h2,p{
+    color: white;
+    padding-bottom: 4vh;
+    line-height: 5vh;
+  }
+  background:linear-gradient(rgb(30, 9, 78),rgba(18, 25, 70, 0.971));
+}
+
+.cnt2data1{
+  padding: 4vh 2vh;
+  /* background:linear-gradient(rgb(30, 9, 78),rgba(18, 25, 70, 0.971)); */
+  display: flex;
+  flex-direction: column;
+  h2{
+    color: rgb(255, 255, 255);
+    padding-bottom: 4vh;
+    line-height: 5vh;
+  }
+  a{
+    text-decoration: none;
+    color: rgb(78, 92, 239);
+    padding-bottom: 4vh;
+    line-height: 5vh;
+  }
+}
+
+.myfooter{
+  background-color: rgb(8, 8, 65);
+  padding-top: 4vh;
+  padding-bottom: 2vh;
+  height: fit-content;
+  text-align: center;
+  align-items: center;
+}
+.footerd1{
+  margin: auto !important;
+  display: flex;
+  flex-direction: row;
+  a{
+
+    text-decoration: none;
+    padding: 1vh 4vh;
+    color: rgb(78, 92, 239);
+  }
+}
+.footerd2{
+  h6{
+    color: rgb(78, 92, 239);
+  }
+}
